@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "names",
+      "done": true
+    },
+    {
+      "id": "contrast",
+      "done": true
+    },
+    {
+      "id": "keyboard",
+      "done": true
+    }
+  ]
+}
